@@ -24,7 +24,7 @@ A fast, lightweight Windows screenshot tool written in Rust — built as a moder
 
 ## Installation
 
-1. Download `Cishoot-Setup-0.1.0.exe` from the [Releases](../../releases) page.
+1. Download `Cishoot-Setup-0.1.0.exe` from the [Releases](https://github.com/rodoelinah/cishoot/releases) page.
 2. Run the installer and launch **Cishoot** from the Start Menu or system tray.
 
 ## Build from Source
@@ -32,7 +32,6 @@ A fast, lightweight Windows screenshot tool written in Rust — built as a moder
 Requires Rust (`cargo`) on Windows:
 
 ```powershell
-cd tools/cishoot-rs
 cargo build --release
 .\target\release\cishoot.exe
 ```
